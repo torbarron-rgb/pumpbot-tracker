@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+updater/state/
+updater/*.log
+updater/*.pid
