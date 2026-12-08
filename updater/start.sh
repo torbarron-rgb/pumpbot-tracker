@@ -10,6 +10,8 @@ fi
 [ -d /workspace/pumpbot ] || { echo "ERROR: /workspace/pumpbot not found, nothing to export"; exit 1; }
 git -C .. config user.name >/dev/null 2>&1 || git -C .. config user.name "torbarron-rgb"
 git -C .. config user.email >/dev/null 2>&1 || git -C .. config user.email "torbarron-rgb@users.noreply.github.com"
+# the box-wide git config points at /usr/bin/gh, which does not exist here; use the real gh for this repo only
+git -C .. config --local credential.https://github.com.helper "!$(command -v gh) auth git-credential"
 nohup setsid bash ./loop.sh >> loop.log 2>&1 &
 echo $! > loop.pid
 echo "started (pid $(cat loop.pid)); log: /workspace/pumpbot-tracker/updater/loop.log"
