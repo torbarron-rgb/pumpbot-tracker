@@ -1,0 +1,357 @@
+{
+ "schema": 1,
+ "updated": "2026-12-08T15:50:17+01:00",
+ "updated_ts": 1796741418,
+ "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
+ "start": {
+  "sol": 0.3,
+  "ts": 1796740380,
+  "live_ts": 1796740440
+ },
+ "mode": {
+  "kind": "paused",
+  "label": "BUYS PAUSED",
+  "detail": "New buys are paused (kill switch). Open positions are still managed.",
+  "armed": true,
+  "kill": true,
+  "panic": false,
+  "uptime_s": 965,
+  "status_age_s": 4
+ },
+ "balance": {
+  "sol": 0.245222,
+  "equity_sol": 0.245222,
+  "usd": 14.5,
+  "sol_usd": 59.11
+ },
+ "pnl": {
+  "sol": -0.054778,
+  "usd": -3.24,
+  "pct": -18.26,
+  "today_sol": -0.054778,
+  "today_usd": -3.24,
+  "today_pct": -18.26,
+  "peak_sol": 0.3,
+  "max_drawdown_pct": 20.45
+ },
+ "stats": {
+  "trades": 5,
+  "wins": 1,
+  "losses": 4,
+  "win_rate": 0.2,
+  "avg_win_sol": 0.01741,
+  "avg_loss_sol": -0.01805,
+  "best": "MEME",
+  "worst": "SATINU",
+  "chain_realized_sol": -0.054778,
+  "bot_reported_realized_sol": 0.032986,
+  "bookkeeping_mismatch": true,
+  "signals_total": 33
+ },
+ "equity_history": [
+  [
+   1796740380,
+   0.3
+  ],
+  [
+   1796740401,
+   0.3
+  ],
+  [
+   1796740656,
+   0.238658
+  ],
+  [
+   1796740854,
+   0.245222
+  ],
+  [
+   1796741418,
+   0.245222
+  ]
+ ],
+ "open_positions": [],
+ "closed_trades": [
+  {
+   "symbol": "MEME",
+   "mint": "AYy7kw2v1dCweGLpcdrRfS1qqoqaNMZ5L1h259Hxpump",
+   "opened": 1796740831.8603165,
+   "closed": 1796740856.1773593,
+   "held_s": 24,
+   "pnl_sol": 0.017414,
+   "pnl_pct": 33.1,
+   "bot_pnl_sol": 0.027659,
+   "verified": true,
+   "mismatch": true,
+   "reasons": [
+    "take profit tier 1 (+50%)",
+    "trailing stop (peak 58%, now 35%)"
+   ],
+   "peak_pct": 58.3,
+   "entry_mcap_usd": 6808,
+   "size_sol": 0.0526,
+   "sigs": [
+    "2cBTmN5Dh28M"
+   ],
+   "buy_sig": "2cBTmN5Dh28MZFya8ZJXKMKrZXatUXQ4tyvWBP7Tyjx198LHVPNPg3evaTjttPjozKkTuUdUyzzjTXVexuTPrUBn"
+  },
+  {
+   "symbol": "Wanda",
+   "mint": "Eo3AyES2d7aNN3yvy7zSk7cAqC8Rbrtvb2adLZuQkeQA",
+   "opened": 1796740834.9867842,
+   "closed": 1796740849.6367686,
+   "held_s": 15,
+   "pnl_sol": -0.005192,
+   "pnl_pct": -10.1,
+   "bot_pnl_sol": 0.072327,
+   "verified": true,
+   "mismatch": true,
+   "reasons": [
+    "take profit tier 1 (+50%)",
+    "take profit tier 2 (+100%)",
+    "trailing stop (peak 603%, now 563%)"
+   ],
+   "peak_pct": 603.3,
+   "entry_mcap_usd": 7651,
+   "size_sol": 0.0517,
+   "sigs": [
+    "vgF8s11ydcd5"
+   ],
+   "buy_sig": "vgF8s11ydcd5kwrHgNQrFNStT8CJkM4KCQyV4AHVaz96naVFzZDx1F96SXxxzCL7ikDywDvoYX4rcS2qrUonX4Y"
+  },
+  {
+   "symbol": "Halal",
+   "mint": "2yksqeq3y2YUSjJE9FVC9DuGeydgSfrHJa55jcVaRYN2",
+   "opened": 1796740823.2383401,
+   "closed": 1796740839.7799964,
+   "held_s": 17,
+   "pnl_sol": -0.005658,
+   "pnl_pct": -11.5,
+   "bot_pnl_sol": -0.005658,
+   "verified": true,
+   "mismatch": false,
+   "reasons": [
+    "stop loss -25.3%"
+   ],
+   "peak_pct": 3.8,
+   "entry_mcap_usd": 7614,
+   "size_sol": 0.0491,
+   "sigs": [
+    "4bCzjyhDy75v"
+   ],
+   "buy_sig": "4bCzjyhDy75vSYEmXWiCWYG5B3TnEMsJ9E3EhvtU8afokPPtww1r2bV1HgeJuQrRDQmMgDTGsfdkcb7mtpffMr89"
+  },
+  {
+   "symbol": "SATINU",
+   "mint": "Bs4PXinrKw6fgn9JG2sQM16EsLwRgNYikNjQhadapump",
+   "opened": 1796740593.0889556,
+   "closed": 1796740657.924427,
+   "held_s": 65,
+   "pnl_sol": -0.033706,
+   "pnl_pct": -64.0,
+   "bot_pnl_sol": -0.033706,
+   "verified": true,
+   "mismatch": false,
+   "reasons": [
+    "stop loss -64.2%"
+   ],
+   "peak_pct": 0.0,
+   "entry_mcap_usd": 4576,
+   "size_sol": 0.0527,
+   "sigs": [
+    "636Z5QG1HwCd"
+   ],
+   "buy_sig": "636Z5QG1HwCdVusyr7F5fU29b5hSh9Fvt2SV3YV7hvxjCHFrBfdjogrLdE2apgNyevRebPzg14Nr2uoioStpinQ8"
+  },
+  {
+   "symbol": "Fudmaxxing",
+   "mint": "2QmdNZVDg1oRpxeFirJ3YuD3pvtuvDQdog2QxRpRpump",
+   "opened": 1796740549.5305116,
+   "closed": 1796740632.543197,
+   "held_s": 83,
+   "pnl_sol": -0.027636,
+   "pnl_pct": -51.1,
+   "bot_pnl_sol": -0.027636,
+   "verified": true,
+   "mismatch": false,
+   "reasons": [
+    "sellers took over (12.60 vs 8.69 SOL in 60s)"
+   ],
+   "peak_pct": 6.9,
+   "entry_mcap_usd": 3718,
+   "size_sol": 0.054,
+   "sigs": [
+    "4JxEvY5Z61ah"
+   ],
+   "buy_sig": "4JxEvY5Z61ahBa6yvkkjJs8vt6S2wbhKUyyNYbm7xayKtfEY6HzJp7F3RpuSdQhTdxhtb4sRYem49PcUEi3xcfHm"
+  }
+ ],
+ "signals": [
+  {
+   "time": "2026-12-08T15:48:18+01:00",
+   "symbol": "Poppy",
+   "mint": "3QeiVzA2MW4yLSZrv7GdxpvATDU8bwkojGTKPw3upump",
+   "mcap_usd": 11148,
+   "buyers_30s": 163,
+   "buyers_2m": 163,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-08T15:47:00+01:00",
+   "symbol": "Poppy",
+   "mint": "mFz2MWxzHALUrinaS744CjLekH8x8xV8oZbvQVppump",
+   "mcap_usd": 11899,
+   "buyers_30s": 134,
+   "buyers_2m": 134,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-08T15:46:36+01:00",
+   "symbol": "BIZZY",
+   "mint": "971rNqpBC4KcDidtCSX31VoGSzgaQAFP52QRyb3Gpump",
+   "mcap_usd": 4058,
+   "buyers_30s": 9,
+   "buyers_2m": 15,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-08T15:44:32+01:00",
+   "symbol": "QBERT",
+   "mint": "4VL4RR5PDC9wqJa5TxLMq31LLBo2eNVrsYyGFtMUpump",
+   "mcap_usd": 3117,
+   "buyers_30s": 29,
+   "buyers_2m": 29,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-08T15:43:37+01:00",
+   "symbol": "BURN",
+   "mint": "9rWMpuVs41uXcLoXkgN2bab741xF9bCZ3LYpQ4ZCpump",
+   "mcap_usd": 4516,
+   "buyers_30s": 51,
+   "buyers_2m": 51,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-08T15:43:09+01:00",
+   "symbol": "NI",
+   "mint": "CcxBMRr3t67igrZawYhB3sdzCwTWm3YBWC7uhV86pump",
+   "mcap_usd": 10535,
+   "buyers_30s": 36,
+   "buyers_2m": 36,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-08T15:43:04+01:00",
+   "symbol": "LONG",
+   "mint": "FP4S56LcdgJXe9q9BN41shkgGGfcdFn6QDcebbWrTRF9",
+   "mcap_usd": 3499,
+   "buyers_30s": 17,
+   "buyers_2m": 24,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-08T15:42:25+01:00",
+   "symbol": "NI",
+   "mint": "CcrTLja32uZ7X79RnaAo5raS68GXzXsF9aJ8ZVjppump",
+   "mcap_usd": 9083,
+   "buyers_30s": 35,
+   "buyers_2m": 35,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-08T15:40:34+01:00",
+   "symbol": "Wanda",
+   "mint": "Eo3AyES2d7aNN3yvy7zSk7cAqC8Rbrtvb2adLZuQkeQA",
+   "mcap_usd": 7651,
+   "buyers_30s": 114,
+   "buyers_2m": 114,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
+   "time": "2026-12-08T15:40:31+01:00",
+   "symbol": "MEME",
+   "mint": "AYy7kw2v1dCweGLpcdrRfS1qqoqaNMZ5L1h259Hxpump",
+   "mcap_usd": 6808,
+   "buyers_30s": 23,
+   "buyers_2m": 23,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  }
+ ],
+ "strategy": {
+  "position_size_sol": 0.05,
+  "max_concurrent": 3,
+  "daily_loss_limit_sol": 0.15,
+  "equity_floor_fraction": 0.5,
+  "equity_floor_sol": 0.15,
+  "fee_reserve_sol": 0.015,
+  "entry": {
+   "min_unique_buyers_short": 8,
+   "short_window_s": 30,
+   "min_unique_buyers_long": 15,
+   "long_window_s": 120,
+   "min_buy_sell_sol_ratio": 1.5,
+   "min_buy_sell_count_ratio": 1.3,
+   "mcap_min_usd": 3000,
+   "mcap_max_usd": 40000,
+   "max_curve_progress_pct": 85,
+   "max_creator_pct": 10,
+   "max_single_wallet_pct": 12,
+   "min_holders": 20,
+   "min_age_s": 20,
+   "max_age_min": 45
+  },
+  "exit": {
+   "stop_loss_pct": -25,
+   "take_profit_tiers": [
+    [
+     50,
+     0.5
+    ],
+    [
+     100,
+     0.3
+    ]
+   ],
+   "trailing_activate_pct": 30,
+   "trailing_drawdown_pct": 20,
+   "max_hold_min": 15,
+   "sellers_window_s": 60,
+   "sellers_min_ratio": 1.2,
+   "stale_no_trade_s": 180
+  },
+  "slippage": {
+   "buy_pct": 25,
+   "sell_pct": 30
+  }
+ },
+ "lessons": {
+  "summary_md": null,
+  "adjustments": []
+ },
+ "shadow": {
+  "closed_trades": 18,
+  "win_rate": 0.278,
+  "realized_pnl_sol": -0.102637
+ }
+}
