@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-08T16:21:03+01:00",
- "updated_ts": 1796743264,
+ "updated": "2026-12-08T16:25:21+01:00",
+ "updated_ts": 1796743522,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -9,27 +9,27 @@
   "live_ts": 1796740440
  },
  "mode": {
-  "kind": "live",
-  "label": "LIVE",
-  "detail": "Trading live with real SOL.",
+  "kind": "paused",
+  "label": "BUYS PAUSED",
+  "detail": "New buys are paused (kill switch). Open positions are still managed.",
   "armed": true,
-  "kill": false,
+  "kill": true,
   "panic": false,
-  "uptime_s": 892,
-  "status_age_s": 1
+  "uptime_s": 1147,
+  "status_age_s": 4
  },
  "balance": {
   "sol": 0.245222,
   "equity_sol": 0.245222,
-  "usd": 14.51,
-  "sol_usd": 59.19
+  "usd": 14.41,
+  "sol_usd": 58.78
  },
  "pnl": {
   "sol": -0.054778,
-  "usd": -3.24,
+  "usd": -3.22,
   "pct": -18.26,
   "today_sol": -0.054778,
-  "today_usd": -3.24,
+  "today_usd": -3.22,
   "today_pct": -18.26,
   "peak_sol": 0.3,
   "max_drawdown_pct": 20.45
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.054778,
   "bot_reported_realized_sol": -0.054778,
   "bookkeeping_mismatch": false,
-  "signals_total": 33
+  "signals_total": 34
  },
  "equity_history": [
   [
@@ -66,7 +66,7 @@
    0.245222
   ],
   [
-   1796743264,
+   1796743522,
    0.245222
   ]
  ],
@@ -188,6 +188,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-08T16:25:18+01:00",
+   "symbol": "ICG",
+   "mint": "Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG",
+   "mcap_usd": 8522,
+   "buyers_30s": 10,
+   "buyers_2m": 25,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-08T15:48:18+01:00",
    "symbol": "Poppy",
    "mint": "3QeiVzA2MW4yLSZrv7GdxpvATDU8bwkojGTKPw3upump",
@@ -285,17 +296,6 @@
    "action": "BUY",
    "result": "taken",
    "blocked": null
-  },
-  {
-   "time": "2026-12-08T15:40:31+01:00",
-   "symbol": "MEME",
-   "mint": "AYy7kw2v1dCweGLpcdrRfS1qqoqaNMZ5L1h259Hxpump",
-   "mcap_usd": 6808,
-   "buyers_30s": 23,
-   "buyers_2m": 23,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
   }
  ],
  "strategy": {
@@ -306,18 +306,18 @@
   "equity_floor_sol": 0.15,
   "fee_reserve_sol": 0.015,
   "entry": {
-   "min_unique_buyers_short": 8,
+   "min_unique_buyers_short": 6,
    "short_window_s": 30,
-   "min_unique_buyers_long": 15,
+   "min_unique_buyers_long": 10,
    "long_window_s": 120,
-   "min_buy_sell_sol_ratio": 1.5,
-   "min_buy_sell_count_ratio": 1.3,
+   "min_buy_sell_sol_ratio": 1.25,
+   "min_buy_sell_count_ratio": 1.1,
    "mcap_min_usd": 3000,
    "mcap_max_usd": 40000,
    "max_curve_progress_pct": 85,
-   "max_creator_pct": 5,
-   "max_single_wallet_pct": 12,
-   "min_holders": 20,
+   "max_creator_pct": 10,
+   "max_single_wallet_pct": 15,
+   "min_holders": 15,
    "min_age_s": 20,
    "max_age_min": 45
   },
