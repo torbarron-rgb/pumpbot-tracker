@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-09T13:31:18+01:00",
- "updated_ts": 1796819479,
+ "updated": "2026-12-09T13:41:44+01:00",
+ "updated_ts": 1796820105,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 71923,
-  "status_age_s": 1
+  "uptime_s": 72544,
+  "status_age_s": 5
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 11.81,
-  "sol_usd": 61.15
+  "usd": 11.91,
+  "sol_usd": 61.67
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.53,
+  "usd": -6.59,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.1,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 320
+  "signals_total": 322
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796819479,
+   1796820105,
    0.193137
   ]
  ],
@@ -440,6 +440,28 @@
  ],
  "signals": [
   {
+   "time": "2026-12-09T13:39:45+01:00",
+   "symbol": "y=mx+b",
+   "mint": "3rj8k2UchkDcN1zQpQ1MXP1QPpNJWcgkNMv3eMTtRmbX",
+   "mcap_usd": 3805,
+   "buyers_30s": 52,
+   "buyers_2m": 52,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-09T13:33:20+01:00",
+   "symbol": "杏香",
+   "mint": "D5N5GwHHL1CHG6654SNRRsRvQKxDyCsFLE3RExddiJJB",
+   "mcap_usd": 3835,
+   "buyers_30s": 29,
+   "buyers_2m": 29,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-09T13:15:10+01:00",
    "symbol": "POOL",
    "mint": "DugaFjteaU19qHZRzkdJFFM1AEoTnxUn6pEhbxfspump",
@@ -523,28 +545,6 @@
    "mcap_usd": 3745,
    "buyers_30s": 42,
    "buyers_2m": 42,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-09T12:32:14+01:00",
-   "symbol": "useprotox",
-   "mint": "8jyZDMQpycVRtLYY6Cxc4g46G9L8qnaWzGstEJAmpump",
-   "mcap_usd": 3218,
-   "buyers_30s": 20,
-   "buyers_2m": 29,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-09T12:32:09+01:00",
-   "symbol": "KAK",
-   "mint": "13dfTW1ndYYAG9Rvh9nzffdKJb5CEgJyM3remzYhLFuj",
-   "mcap_usd": 3557,
-   "buyers_30s": 47,
-   "buyers_2m": 47,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
