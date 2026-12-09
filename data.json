@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-09T05:34:07+01:00",
- "updated_ts": 1796790848,
+ "updated": "2026-12-09T05:47:24+01:00",
+ "updated_ts": 1796791644,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 43291,
+  "uptime_s": 44086,
   "status_age_s": 2
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 11.48,
-  "sol_usd": 59.45
+  "usd": 11.5,
+  "sol_usd": 59.55
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.35,
+  "usd": -6.36,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.1,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 230
+  "signals_total": 231
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796790848,
+   1796791644,
    0.193137
   ]
  ],
@@ -440,6 +440,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-09T05:34:27+01:00",
+   "symbol": "SNOWMAN",
+   "mint": "6jB2RHDQUq2bv8btQxT1ZmbMcgRw86J9A8iYmjurpump",
+   "mcap_usd": 3321,
+   "buyers_30s": 21,
+   "buyers_2m": 53,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-09T05:22:01+01:00",
    "symbol": "SantaMoto",
    "mint": "szqf7PAEHXR7qhxefAHYHreePaXdp2J4kiRBE3Epump",
@@ -534,17 +545,6 @@
    "mcap_usd": 3964,
    "buyers_30s": 62,
    "buyers_2m": 62,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-09T04:58:22+01:00",
-   "symbol": "bass",
-   "mint": "KJnUcx3tsfFgEULjk4iVC1gQSs2hj1YzeEPjta5pump",
-   "mcap_usd": 4852,
-   "buyers_30s": 35,
-   "buyers_2m": 135,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
