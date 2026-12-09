@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-09T18:02:42+01:00",
- "updated_ts": 1796835763,
+ "updated": "2026-12-09T18:06:47+01:00",
+ "updated_ts": 1796836007,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 88203,
-  "status_age_s": 5
+  "uptime_s": 88448,
+  "status_age_s": 4
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 11.98,
-  "sol_usd": 62.04
+  "usd": 12.01,
+  "sol_usd": 62.16
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.63,
+  "usd": -6.64,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.1,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 401
+  "signals_total": 406
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796835763,
+   1796836007,
    0.193137
   ]
  ],
@@ -440,6 +440,61 @@
  ],
  "signals": [
   {
+   "time": "2026-12-09T18:06:25+01:00",
+   "symbol": "POKETTLE",
+   "mint": "3jsZgYeUBWSQttk8VSae4voZyru5xYrpXfURB9vTpump",
+   "mcap_usd": 6078,
+   "buyers_30s": 6,
+   "buyers_2m": 22,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-09T18:06:22+01:00",
+   "symbol": "Pinky",
+   "mint": "EHRAK1MmSqPHB5kjxA8sX1qvXK2kooucPnduJiQzpump",
+   "mcap_usd": 4182,
+   "buyers_30s": 31,
+   "buyers_2m": 31,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-09T18:06:19+01:00",
+   "symbol": "DOG",
+   "mint": "2vv6A8dxbM7Eo7KJmG9LVUzfRBsQwbNroWCwuc8zpump",
+   "mcap_usd": 8755,
+   "buyers_30s": 69,
+   "buyers_2m": 165,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-09T18:04:40+01:00",
+   "symbol": "LFG",
+   "mint": "2DahZEnN1aDUNV5rTF9KD5Cuw2BYz1tMU4zqrXfNpump",
+   "mcap_usd": 4037,
+   "buyers_30s": 39,
+   "buyers_2m": 39,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-09T18:04:37+01:00",
+   "symbol": "Noir",
+   "mint": "BzUzRuhGUxLP7nNGraQFC87XmmMUbVKFwJXX6vFWpump",
+   "mcap_usd": 3053,
+   "buyers_30s": 28,
+   "buyers_2m": 30,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-09T18:00:12+01:00",
    "symbol": "existing",
    "mint": "12AK6aqEXcoTDeM3G9XdWLfoeB2CuqQ6RrESkPTrpump",
@@ -493,61 +548,6 @@
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-09T17:53:52+01:00",
-   "symbol": "Dugs",
-   "mint": "8Hzk1Bu7YoUeSPBbrpzvvv3B4xx4Xyb6jk1GkNT2S76N",
-   "mcap_usd": 7888,
-   "buyers_30s": 31,
-   "buyers_2m": 62,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-09T17:51:12+01:00",
-   "symbol": "NOLAND",
-   "mint": "26aA6UAesBgyZ852BR8iDgypZHqZsnMuahF4XjK6rgr2",
-   "mcap_usd": 3296,
-   "buyers_30s": 16,
-   "buyers_2m": 38,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-09T17:49:38+01:00",
-   "symbol": "Yolk",
-   "mint": "CPRxnaPTyKBCa4B4tTRKC6jZFcvn1Sekxmvp4apipump",
-   "mcap_usd": 4181,
-   "buyers_30s": 8,
-   "buyers_2m": 33,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-09T17:49:18+01:00",
-   "symbol": "QLOCK",
-   "mint": "49FqBM451aV2oAozpcyyUSJguTbZLey21suzZgp3pump",
-   "mcap_usd": 3980,
-   "buyers_30s": 59,
-   "buyers_2m": 59,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-09T17:49:02+01:00",
-   "symbol": "EVENTPAD",
-   "mint": "FsMuyzrKPPNYU6UB49W8m3HrH4EHnFyucDonpKD5pump",
-   "mcap_usd": 4447,
-   "buyers_30s": 41,
-   "buyers_2m": 41,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
   }
  ],
  "strategy": {
@@ -598,7 +598,7 @@
   }
  },
  "lessons": {
-  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-09T18:01:20+01:00. Losses analysed: 12, wins: 2.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 8 (learned) (default 10, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 2.5 (default 2.5, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 15 (default 15, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 6 (default 6, bounds 6-10, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 3\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 48\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the default)",
+  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-09T18:06:28+01:00. Losses analysed: 12, wins: 2.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 8 (learned) (default 10, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 2.5 (default 2.5, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 15 (default 15, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 6 (default 6, bounds 6-10, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 3\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 48\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the default)",
   "adjustments": [
    {
     "ts": "2026-12-08T15:53:32+01:00",
