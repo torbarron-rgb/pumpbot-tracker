@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-10T04:18:48+01:00",
- "updated_ts": 1796872728,
+ "updated": "2026-12-10T04:32:42+01:00",
+ "updated_ts": 1796873563,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 125171,
+  "uptime_s": 126006,
   "status_age_s": 1
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 11.78,
-  "sol_usd": 61.01
+  "usd": 11.8,
+  "sol_usd": 61.11
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.52,
+  "usd": -6.53,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.1,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 501
+  "signals_total": 503
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796872728,
+   1796873563,
    0.193137
   ]
  ],
@@ -440,6 +440,28 @@
  ],
  "signals": [
   {
+   "time": "2026-12-10T04:26:09+01:00",
+   "symbol": "WHY",
+   "mint": "AnYRvG65DgP7rBWgGZbBkZUecRZWtmSogG7xAs5Wpump",
+   "mcap_usd": 4673,
+   "buyers_30s": 46,
+   "buyers_2m": 46,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-10T04:19:03+01:00",
+   "symbol": "HASHKEEP",
+   "mint": "3TE2yKHxYSj6hggF77jr3WTZZKA36tMqyKSM8CTnpump",
+   "mcap_usd": 3365,
+   "buyers_30s": 13,
+   "buyers_2m": 28,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-10T03:58:49+01:00",
    "symbol": "Noob",
    "mint": "3kbcJiYnebysB4e2tBjbbBfUijSBdu3Rf3TRFDLopump",
@@ -523,28 +545,6 @@
    "mcap_usd": 4000,
    "buyers_30s": 15,
    "buyers_2m": 21,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-10T03:26:21+01:00",
-   "symbol": "kim",
-   "mint": "BTdQVNpUyuD87N5n83PZLXsNYf1HMrhNVV5jACJnpump",
-   "mcap_usd": 8818,
-   "buyers_30s": 12,
-   "buyers_2m": 44,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-10T03:25:02+01:00",
-   "symbol": "OSCAR",
-   "mint": "H3u19Cr4X6VJUbegzAHWR9MAyVX1ajsaUk8oMWzEpump",
-   "mcap_usd": 3627,
-   "buyers_30s": 29,
-   "buyers_2m": 29,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
