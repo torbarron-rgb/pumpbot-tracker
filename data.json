@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-10T19:31:02+01:00",
- "updated_ts": 1796927462,
+ "updated": "2026-12-10T19:45:15+01:00",
+ "updated_ts": 1796928315,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 179903,
-  "status_age_s": 3
+  "uptime_s": 180755,
+  "status_age_s": 4
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 11.41,
-  "sol_usd": 59.09
+  "usd": 11.43,
+  "sol_usd": 59.19
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.31,
+  "usd": -6.33,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.1,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 693
+  "signals_total": 694
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796927462,
+   1796928315,
    0.193137
   ]
  ],
@@ -440,6 +440,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-10T19:31:19+01:00",
+   "symbol": "QDAY",
+   "mint": "HdBXF4AwfPHrkgew88FRwaSFSgHy1ZHS6XVLoSG6pump",
+   "mcap_usd": 4163,
+   "buyers_30s": 27,
+   "buyers_2m": 55,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-10T19:28:58+01:00",
    "symbol": "Pumika",
    "mint": "8cSvXcibvULvfbhq45FWESCdUWQ7Rt8aUgyvyAkLpump",
@@ -534,17 +545,6 @@
    "mcap_usd": 3805,
    "buyers_30s": 35,
    "buyers_2m": 58,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-10T18:47:03+01:00",
-   "symbol": "Midjourney",
-   "mint": "qcBTrBqzpktFtSYW25LWZP877ZoouHCWgb2WwxKpump",
-   "mcap_usd": 4991,
-   "buyers_30s": 22,
-   "buyers_2m": 36,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
