@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-11T14:23:04+01:00",
- "updated_ts": 1796995385,
+ "updated": "2026-12-11T14:35:16+01:00",
+ "updated_ts": 1796996117,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 247826,
-  "status_age_s": 4
+  "uptime_s": 248559,
+  "status_age_s": 3
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 11.08,
-  "sol_usd": 57.37
+  "usd": 11.06,
+  "sol_usd": 57.27
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.13,
+  "usd": -6.12,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.09,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 862
+  "signals_total": 866
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796995385,
+   1796996117,
    0.193137
   ]
  ],
@@ -440,6 +440,50 @@
  ],
  "signals": [
   {
+   "time": "2026-12-11T14:34:30+01:00",
+   "symbol": "WWMI",
+   "mint": "3DVnpYC2dkxZcww27HyWyK1XFQy16K7YKnHFvT58pump",
+   "mcap_usd": 4298,
+   "buyers_30s": 48,
+   "buyers_2m": 56,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T14:31:34+01:00",
+   "symbol": "Nuanju",
+   "mint": "3PXnPNP9bYDTWSGgu8PBF8VUF99hvd3aoFUbr8Ripump",
+   "mcap_usd": 3793,
+   "buyers_30s": 51,
+   "buyers_2m": 51,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T14:29:52+01:00",
+   "symbol": "シド",
+   "mint": "A3iDKsu8V9osyMEvxikMP2r1PWMVAsQ8nHHWGzE8pump",
+   "mcap_usd": 6910,
+   "buyers_30s": 10,
+   "buyers_2m": 10,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T14:23:40+01:00",
+   "symbol": "Sid",
+   "mint": "2AA1TGuMCswbLryp2FuxddKrN7BEJWXusz8Gz3Gnpump",
+   "mcap_usd": 4538,
+   "buyers_30s": 19,
+   "buyers_2m": 19,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-11T14:22:48+01:00",
    "symbol": "GINGERCAT",
    "mint": "47fgfh9r9Tht7QK8Y52mwgv5hGELkchkAVnceG5Spump",
@@ -504,50 +548,6 @@
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T13:52:55+01:00",
-   "symbol": "EZHUTHACHAN",
-   "mint": "25GrGhbPKnKkJAh318eqPzoMNs8D1T7BDTX48Dogpump",
-   "mcap_usd": 4772,
-   "buyers_30s": 82,
-   "buyers_2m": 82,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T13:49:36+01:00",
-   "symbol": "BAXTER",
-   "mint": "6tq4xBeMBffpNtxVwG9wjDixDpaxuaPQ3yZFtdpHpump",
-   "mcap_usd": 6220,
-   "buyers_30s": 8,
-   "buyers_2m": 27,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T13:40:13+01:00",
-   "symbol": "Ginbato",
-   "mint": "GP9rgf1tbduJczWQ7HVmD6TY3tgB8fkescqbbzumpump",
-   "mcap_usd": 3423,
-   "buyers_30s": 10,
-   "buyers_2m": 20,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T13:35:55+01:00",
-   "symbol": "PI",
-   "mint": "HzTEgBpc7W8RhsS3bRuJNko8VBhzKJSacXE7tCwsoMMq",
-   "mcap_usd": 6171,
-   "buyers_30s": 19,
-   "buyers_2m": 87,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
   }
  ],
  "strategy": {
@@ -598,7 +598,7 @@
   }
  },
  "lessons": {
-  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-11T14:23:03+01:00. Losses analysed: 12, wins: 2.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 8 (learned) (default 10, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 2.5 (default 2.5, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 15 (default 15, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 6 (default 6, bounds 6-10, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 3\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 48\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the default)",
+  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-11T14:34:20+01:00. Losses analysed: 12, wins: 2.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 8 (learned) (default 10, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 2.5 (default 2.5, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 15 (default 15, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 6 (default 6, bounds 6-10, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 3\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 48\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the default)",
   "adjustments": [
    {
     "ts": "2026-12-08T15:53:32+01:00",
