@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-11T19:11:48+01:00",
- "updated_ts": 1797012709,
+ "updated": "2026-12-11T19:23:58+01:00",
+ "updated_ts": 1797013439,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 1554,
-  "status_age_s": 4
+  "uptime_s": 2287,
+  "status_age_s": 6
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 11.0,
-  "sol_usd": 56.94
+  "usd": 10.95,
+  "sol_usd": 56.69
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.08,
+  "usd": -6.06,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.09,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 902
+  "signals_total": 906
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1797012709,
+   1797013439,
    0.193137
   ]
  ],
@@ -440,6 +440,50 @@
  ],
  "signals": [
   {
+   "time": "2026-12-11T19:15:45+01:00",
+   "symbol": "Rent",
+   "mint": "6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump",
+   "mcap_usd": 8012,
+   "buyers_30s": 9,
+   "buyers_2m": 40,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T19:14:10+01:00",
+   "symbol": "MAXX",
+   "mint": "DYaeMVSwLJTqR8uJB1FFJ2mJV9jsqoe3L22ELw4Xpump",
+   "mcap_usd": 6060,
+   "buyers_30s": 19,
+   "buyers_2m": 62,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T19:13:29+01:00",
+   "symbol": "ETHEL",
+   "mint": "FRHQhQMgRWYgJ6HU2QLVz1UpL9daTJfqk3Gjey6Ypump",
+   "mcap_usd": 6387,
+   "buyers_30s": 10,
+   "buyers_2m": 40,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T19:12:10+01:00",
+   "symbol": "PUNCHPENG",
+   "mint": "GZd7nn8MHBbMkzxhyS5Vos2xy5uJAZrXb6D6jF3vpump",
+   "mcap_usd": 3518,
+   "buyers_30s": 8,
+   "buyers_2m": 26,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-11T19:03:25+01:00",
    "symbol": "PUNGU",
    "mint": "4ceHQ2vTbehkdamvjV3CvuTkG7pbksB9Y3XvuNkmpump",
@@ -501,50 +545,6 @@
    "mcap_usd": 5222,
    "buyers_30s": 13,
    "buyers_2m": 57,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T18:37:42+01:00",
-   "symbol": "BAG",
-   "mint": "7QqeJnr4pFwjG39fLhr5F7NkB9N6MNwPiqdmjysw4myA",
-   "mcap_usd": 3341,
-   "buyers_30s": 24,
-   "buyers_2m": 28,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T18:37:17+01:00",
-   "symbol": "EZHUTHACHAN",
-   "mint": "277vrej6QbxQR8DsqUrNbwxxgq5jEAdZqmPsWHmnpump",
-   "mcap_usd": 4662,
-   "buyers_30s": 61,
-   "buyers_2m": 73,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T18:35:54+01:00",
-   "symbol": "SPI",
-   "mint": "9u1M3ipM5sKTxjcdeAECUrmS6qTigM3dbBHpAf6rpump",
-   "mcap_usd": 4967,
-   "buyers_30s": 9,
-   "buyers_2m": 26,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T18:23:31+01:00",
-   "symbol": "punchyo",
-   "mint": "58kkuTD5rX1v3KdB1KM65SzFYZaneBCNnUxssAVrpump",
-   "mcap_usd": 5834,
-   "buyers_30s": 29,
-   "buyers_2m": 78,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
