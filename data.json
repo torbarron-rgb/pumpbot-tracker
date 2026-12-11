@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-11T01:00:23+01:00",
- "updated_ts": 1796947223,
+ "updated": "2026-12-11T01:10:55+01:00",
+ "updated_ts": 1796947856,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,8 +15,8 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 199664,
-  "status_age_s": 4
+  "uptime_s": 200300,
+  "status_age_s": 1
  },
  "balance": {
   "sol": 0.193137,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 744
+  "signals_total": 746
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796947223,
+   1796947856,
    0.193137
   ]
  ],
@@ -440,6 +440,28 @@
  ],
  "signals": [
   {
+   "time": "2026-12-11T01:08:45+01:00",
+   "symbol": "AGENCBALL",
+   "mint": "FzhN91EgYZpeDyM3GAgrez8MU6VTVxqDLXuceFzjpump",
+   "mcap_usd": 3232,
+   "buyers_30s": 35,
+   "buyers_2m": 35,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T01:03:21+01:00",
+   "symbol": "EI",
+   "mint": "8gP6cgF3uHbRgwnusmzNJrREyEMCbEi3CsmdtX3fpump",
+   "mcap_usd": 4595,
+   "buyers_30s": 34,
+   "buyers_2m": 34,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-11T00:57:22+01:00",
    "symbol": "GIF",
    "mint": "F764iAA8XFGoJuDUAX5yFeQA7M614rPY9E172C6spump",
@@ -523,28 +545,6 @@
    "mcap_usd": 4277,
    "buyers_30s": 11,
    "buyers_2m": 15,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T00:07:50+01:00",
-   "symbol": "Chibi-chan",
-   "mint": "3gor82H9w7g1mKp4CxWAMFhq3xgPDwgaayGFRqyBpump",
-   "mcap_usd": 3762,
-   "buyers_30s": 24,
-   "buyers_2m": 49,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T00:06:02+01:00",
-   "symbol": "Runner",
-   "mint": "3t49q1AWkY6hEYSFzdNfYEofShebPskNoqgi1vKapump",
-   "mcap_usd": 3231,
-   "buyers_30s": 9,
-   "buyers_2m": 30,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
