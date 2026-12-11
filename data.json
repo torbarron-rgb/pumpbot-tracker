@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-11T09:22:09+01:00",
- "updated_ts": 1796977329,
+ "updated": "2026-12-11T09:36:21+01:00",
+ "updated_ts": 1796978182,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 229773,
+  "uptime_s": 230625,
   "status_age_s": 1
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 10.99,
-  "sol_usd": 56.88
+  "usd": 11.05,
+  "sol_usd": 57.2
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.08,
+  "usd": -6.11,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.09,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 813
+  "signals_total": 816
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796977329,
+   1796978182,
    0.193137
   ]
  ],
@@ -440,6 +440,39 @@
  ],
  "signals": [
   {
+   "time": "2026-12-11T09:28:54+01:00",
+   "symbol": "B.coli",
+   "mint": "6kKaEQeadyw8zMGys6j19MNCcqUWkjVixTktgTXepump",
+   "mcap_usd": 3280,
+   "buyers_30s": 14,
+   "buyers_2m": 18,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T09:28:19+01:00",
+   "symbol": "PODL",
+   "mint": "8aTiBWsv8MBY71MZH8YUckmffTfmGfYNN5gSgAFTpump",
+   "mcap_usd": 3306,
+   "buyers_30s": 45,
+   "buyers_2m": 45,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
+   "time": "2026-12-11T09:23:03+01:00",
+   "symbol": "BOOLSTER",
+   "mint": "3Q8MSLg4PKYNh2cPJJ1qMTKYNS7enjJUxNwcR99vpump",
+   "mcap_usd": 3029,
+   "buyers_30s": 12,
+   "buyers_2m": 24,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-11T09:15:28+01:00",
    "symbol": "Oyakata",
    "mint": "8xFKwrNM7JP8KiKRkLRH7ideETJ33FmDm9Eaycs9pump",
@@ -512,39 +545,6 @@
    "mcap_usd": 5250,
    "buyers_30s": 16,
    "buyers_2m": 16,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T08:35:58+01:00",
-   "symbol": "GOAT",
-   "mint": "F7xwJc4MXHiYhWjU37jWC9g7NgN2XqrSzVJqfsxfpump",
-   "mcap_usd": 3314,
-   "buyers_30s": 24,
-   "buyers_2m": 28,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T08:35:50+01:00",
-   "symbol": "Securakey",
-   "mint": "FcQQL18UfrmRczSLgZ3abn8FUxgvcueqBApLYUVcpump",
-   "mcap_usd": 6497,
-   "buyers_30s": 17,
-   "buyers_2m": 38,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T08:35:29+01:00",
-   "symbol": "GOAT",
-   "mint": "ExALrWXonh6aeyhZFgKpRJD6P1rBpXzNZZDNMfHGpump",
-   "mcap_usd": 3608,
-   "buyers_30s": 44,
-   "buyers_2m": 44,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
