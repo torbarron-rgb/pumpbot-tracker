@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-11T06:05:31+01:00",
- "updated_ts": 1796965532,
+ "updated": "2026-12-11T06:18:32+01:00",
+ "updated_ts": 1796966313,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 217975,
+  "uptime_s": 218756,
   "status_age_s": 1
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
-  "usd": 11.2,
-  "sol_usd": 57.98
+  "usd": 11.17,
+  "sol_usd": 57.84
  },
  "pnl": {
   "sol": -0.106863,
-  "usd": -6.2,
+  "usd": -6.18,
   "pct": -35.62,
   "today_sol": -0.001648,
   "today_usd": -0.1,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 782
+  "signals_total": 783
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1796965532,
+   1796966313,
    0.193137
   ]
  ],
@@ -440,6 +440,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-11T06:14:57+01:00",
+   "symbol": "jef",
+   "mint": "9MJnkWmo1dRTpfxbGeeDuEWruHcQegMEwrQnKuozpump",
+   "mcap_usd": 3120,
+   "buyers_30s": 33,
+   "buyers_2m": 33,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-11T05:57:43+01:00",
    "symbol": "TakisKing",
    "mint": "5gGCSS6BeYkZsHstVFGFprJ3EMFiHfkcWDmrQheKpump",
@@ -534,17 +545,6 @@
    "mcap_usd": 3882,
    "buyers_30s": 88,
    "buyers_2m": 88,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-11T04:56:55+01:00",
-   "symbol": "btcrooms",
-   "mint": "Ef6kCPydjPkah6KNYZzG8BfXVMN8sqNYRuJwaeJfpump",
-   "mcap_usd": 3783,
-   "buyers_30s": 20,
-   "buyers_2m": 53,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
