@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-13T13:31:04+01:00",
- "updated_ts": 1797165065,
+ "updated": "2026-12-13T13:36:12+01:00",
+ "updated_ts": 1797165372,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,38 +15,38 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 966,
-  "status_age_s": 6
+  "uptime_s": 1275,
+  "status_age_s": 3
  },
  "balance": {
-  "sol": 0.173147,
-  "equity_sol": 0.173147,
-  "usd": 9.94,
-  "sol_usd": 57.39
+  "sol": 0.169949,
+  "equity_sol": 0.169949,
+  "usd": 9.77,
+  "sol_usd": 57.47
  },
  "pnl": {
-  "sol": -0.126853,
-  "usd": -7.28,
-  "pct": -42.28,
-  "today_sol": -0.021638,
-  "today_usd": -1.24,
-  "today_pct": -11.11,
+  "sol": -0.130051,
+  "usd": -7.47,
+  "pct": -43.35,
+  "today_sol": -0.024836,
+  "today_usd": -1.43,
+  "today_pct": -12.75,
   "peak_sol": 0.3,
   "max_drawdown_pct": 46.22
  },
  "stats": {
-  "trades": 21,
+  "trades": 23,
   "wins": 3,
-  "losses": 18,
-  "win_rate": 0.1429,
+  "losses": 20,
+  "win_rate": 0.1304,
   "avg_win_sol": 0.00972,
-  "avg_loss_sol": -0.00865,
+  "avg_loss_sol": -0.00795,
   "best": "MEME",
   "worst": "SATINU",
-  "chain_realized_sol": -0.12655,
-  "bot_reported_realized_sol": -0.127317,
+  "chain_realized_sol": -0.129748,
+  "bot_reported_realized_sol": -0.130515,
   "bookkeeping_mismatch": false,
-  "signals_total": 1261
+  "signals_total": 1263
  },
  "equity_history": [
   [
@@ -118,12 +118,64 @@
    0.173147
   ],
   [
-   1797165065,
-   0.173147
+   1797165186,
+   0.171194
+  ],
+  [
+   1797165282,
+   0.169949
+  ],
+  [
+   1797165372,
+   0.169949
   ]
  ],
  "open_positions": [],
  "closed_trades": [
+  {
+   "symbol": "ass",
+   "mint": "7MtsWnGzipNNiESkZXZYovmoCoZ8UHz9KTbncb91pump",
+   "opened": 1797165278.4233646,
+   "closed": 1797165283.107298,
+   "held_s": 5,
+   "pnl_sol": -0.001245,
+   "pnl_pct": -4.1,
+   "bot_pnl_sol": -0.001245,
+   "verified": true,
+   "mismatch": false,
+   "reasons": [
+    "sell burst (2.1 SOL from 6 sells in 3s)"
+   ],
+   "peak_pct": 6.2,
+   "entry_mcap_usd": 3324,
+   "size_sol": 0.0301,
+   "sigs": [
+    "4mYEW1t8a9wb"
+   ],
+   "buy_sig": "4mYEW1t8a9wbqEmC7JbfXCQFMmZatjc4LsvhAgAx2SeaeacDVCKFN2Mhjx7tiAFTKi8YtWpfZwHA5MYC4eFZx5VD"
+  },
+  {
+   "symbol": "VAGUEPOST",
+   "mint": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump",
+   "opened": 1797165184.7336123,
+   "closed": 1797165187.3343918,
+   "held_s": 3,
+   "pnl_sol": -0.001953,
+   "pnl_pct": -6.5,
+   "bot_pnl_sol": -0.001953,
+   "verified": true,
+   "mismatch": false,
+   "reasons": [
+    "sell burst (2.7 SOL from 3 sells in 3s)"
+   ],
+   "peak_pct": 0.0,
+   "entry_mcap_usd": 6731,
+   "size_sol": 0.0299,
+   "sigs": [
+    "vfgimiHFcHeE"
+   ],
+   "buy_sig": "vfgimiHFcHeEH4vHTvUmrnrqj39AvmyKGRD8faZ49QNPoPedUvdNpMaan6HPqo8LzzEzkrKKrw7oy153MpdhzYQ"
+  },
   {
    "symbol": "TREE",
    "mint": "4Q6Xf7bUMn9rf7GuknymeWXs3LVzYQUJGaG3J2Nbpump",
@@ -592,6 +644,28 @@
  ],
  "signals": [
   {
+   "time": "2026-12-13T13:34:37+01:00",
+   "symbol": "ass",
+   "mint": "7MtsWnGzipNNiESkZXZYovmoCoZ8UHz9KTbncb91pump",
+   "mcap_usd": 3324,
+   "buyers_30s": 50,
+   "buyers_2m": 50,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
+   "time": "2026-12-13T13:33:04+01:00",
+   "symbol": "VAGUEPOST",
+   "mint": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump",
+   "mcap_usd": 6731,
+   "buyers_30s": 6,
+   "buyers_2m": 35,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-13T13:28:25+01:00",
    "symbol": "TREE",
    "mint": "4Q6Xf7bUMn9rf7GuknymeWXs3LVzYQUJGaG3J2Nbpump",
@@ -678,28 +752,6 @@
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-13T12:19:27+01:00",
-   "symbol": "PBD",
-   "mint": "AVMKM2TZrH9MqURuctwBZNPsZTBGAzdD7t6e8spspump",
-   "mcap_usd": 3358,
-   "buyers_30s": 29,
-   "buyers_2m": 54,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-13T11:50:09+01:00",
-   "symbol": "SOLBISCUIT",
-   "mint": "Hx18uifrKo4q77YEjA1ha6dd593Wnwnd21HsJDnmpump",
-   "mcap_usd": 3042,
-   "buyers_30s": 26,
-   "buyers_2m": 49,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
   }
  ],
  "strategy": {
@@ -750,34 +802,8 @@
   }
  },
  "lessons": {
-  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-13T13:30:49+01:00. Losses analysed: 18, wins: 2.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 7 (learned) (default 10, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 2.5 (default 2.5, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 15 (default 15, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 6 (default 6, bounds 6-10, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 6\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 66\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the default)",
+  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-13T13:34:43+01:00. Losses analysed: 20, wins: 2.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 7 (learned) (default 10, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 2.5 (default 2.5, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 15 (default 15, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 6 (default 6, bounds 6-10, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 6\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 72\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the default)",
   "adjustments": [
-   {
-    "ts": "2026-12-08T15:53:32+01:00",
-    "param": "max_creator_pct",
-    "old": 5,
-    "new": 4,
-    "bounds": [
-     2,
-     10
-    ],
-    "direction": "tighten",
-    "reason": "live loss SATINU: rug / dev sell",
-    "trade": "Bs4PXinrKw6fgn9JG2sQM16EsLwRgNYikNjQhadapump"
-   },
-   {
-    "ts": "2026-12-08T15:53:32+01:00",
-    "param": "max_bundled_buyer_frac",
-    "old": 0.7,
-    "new": 0.65,
-    "bounds": [
-     0.3,
-     0.7
-    ],
-    "direction": "tighten",
-    "reason": "live loss SATINU: sell burst",
-    "trade": "Bs4PXinrKw6fgn9JG2sQM16EsLwRgNYikNjQhadapump"
-   },
    {
     "ts": "2026-12-08T15:53:32+01:00",
     "param": "max_top3_volume_share",
@@ -1013,6 +1039,18 @@
     "action": "no_change",
     "reason": "live loss TREE only -1.0% (< 15.0% threshold)",
     "trade": "4Q6Xf7bUMn9rf7GuknymeWXs3LVzYQUJGaG3J2Nbpump"
+   },
+   {
+    "ts": "2026-12-13T13:33:07+01:00",
+    "action": "no_change",
+    "reason": "live loss VAGUEPOST only -6.5% (< 15.0% threshold)",
+    "trade": "6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump"
+   },
+   {
+    "ts": "2026-12-13T13:34:43+01:00",
+    "action": "no_change",
+    "reason": "live loss ass only -4.1% (< 15.0% threshold)",
+    "trade": "7MtsWnGzipNNiESkZXZYovmoCoZ8UHz9KTbncb91pump"
    }
   ]
  },
