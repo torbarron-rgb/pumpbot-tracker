@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-13T18:27:57+01:00",
- "updated_ts": 1797182878,
+ "updated": "2026-12-13T18:31:59+01:00",
+ "updated_ts": 1797183120,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,38 +15,38 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 10241,
-  "status_age_s": 1
+  "uptime_s": 10481,
+  "status_age_s": 3
  },
  "balance": {
-  "sol": 0.176073,
-  "equity_sol": 0.176073,
-  "usd": 10.18,
-  "sol_usd": 57.8
+  "sol": 0.176018,
+  "equity_sol": 0.176018,
+  "usd": 10.14,
+  "sol_usd": 57.6
  },
  "pnl": {
-  "sol": -0.123927,
-  "usd": -7.16,
-  "pct": -41.31,
-  "today_sol": -0.018712,
+  "sol": -0.123982,
+  "usd": -7.14,
+  "pct": -41.33,
+  "today_sol": -0.018767,
   "today_usd": -1.08,
-  "today_pct": -9.61,
+  "today_pct": -9.63,
   "peak_sol": 0.3,
   "max_drawdown_pct": 52.91
  },
  "stats": {
-  "trades": 39,
+  "trades": 40,
   "wins": 7,
-  "losses": 32,
-  "win_rate": 0.1795,
+  "losses": 33,
+  "win_rate": 0.175,
   "avg_win_sol": 0.00753,
-  "avg_loss_sol": -0.00551,
+  "avg_loss_sol": -0.00535,
   "best": "MEME",
   "worst": "SATINU",
-  "chain_realized_sol": -0.123624,
-  "bot_reported_realized_sol": -0.124391,
+  "chain_realized_sol": -0.123679,
+  "bot_reported_realized_sol": -0.124446,
   "bookkeeping_mismatch": false,
-  "signals_total": 1279
+  "signals_total": 1280
  },
  "equity_history": [
   [
@@ -186,12 +186,32 @@
    0.176128
   ],
   [
-   1797182878,
-   0.176073
+   1797183120,
+   0.176018
   ]
  ],
  "open_positions": [],
  "closed_trades": [
+  {
+   "symbol": "SPD",
+   "mint": "Tgnivcv3dN8pV1LUfscnRqtLZAabcF4CcXGmFkWpump",
+   "opened": 1797182940.1187558,
+   "closed": 1797182941.2081754,
+   "held_s": 1,
+   "pnl_sol": -5.5e-05,
+   "pnl_pct": null,
+   "bot_pnl_sol": -5.5e-05,
+   "verified": false,
+   "mismatch": false,
+   "reasons": [
+    "buy failed"
+   ],
+   "peak_pct": 0.0,
+   "entry_mcap_usd": 3202,
+   "size_sol": 0,
+   "sigs": [],
+   "buy_sig": null
+  },
   {
    "symbol": "win",
    "mint": "WbatKvzGmPjUuDtQY9Zq5VyzkLEFDd54fLn9VpZpKgX",
@@ -730,7 +750,7 @@
     "sellers took over (2.74 vs 1.97 SOL in 60s)"
    ],
    "peak_pct": 3.5,
-   "entry_mcap_usd": 5562,
+   "entry_mcap_usd": null,
    "size_sol": 0.0307,
    "sigs": [
     "3y6w4QoNS8K8"
@@ -1051,6 +1071,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-13T18:29:00+01:00",
+   "symbol": "SPD",
+   "mint": "Tgnivcv3dN8pV1LUfscnRqtLZAabcF4CcXGmFkWpump",
+   "mcap_usd": 3202,
+   "buyers_30s": 27,
+   "buyers_2m": 27,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-13T17:27:18+01:00",
    "symbol": "win",
    "mint": "WbatKvzGmPjUuDtQY9Zq5VyzkLEFDd54fLn9VpZpKgX",
@@ -1145,17 +1176,6 @@
    "mcap_usd": 3416,
    "buyers_30s": 59,
    "buyers_2m": 59,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
-  },
-  {
-   "time": "2026-12-13T15:21:24+01:00",
-   "symbol": "Chirin",
-   "mint": "49UMSWXsqz5dn2YkpC5kqetP2j4u5vRo8N6bRq2E4TWV",
-   "mcap_usd": 6163,
-   "buyers_30s": 18,
-   "buyers_2m": 31,
    "action": "BUY",
    "result": "taken",
    "blocked": null
