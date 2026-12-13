@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-13T16:26:04+01:00",
- "updated_ts": 1797175564,
+ "updated": "2026-12-13T16:30:06+01:00",
+ "updated_ts": 1797175806,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 2924,
-  "status_age_s": 4
+  "uptime_s": 3169,
+  "status_age_s": 1
  },
  "balance": {
   "sol": 0.176565,
   "equity_sol": 0.176565,
-  "usd": 10.18,
-  "sol_usd": 57.63
+  "usd": 10.15,
+  "sol_usd": 57.46
  },
  "pnl": {
   "sol": -0.123435,
-  "usd": -7.11,
+  "usd": -7.09,
   "pct": -41.14,
   "today_sol": -0.01822,
   "today_usd": -1.05,
@@ -35,18 +35,18 @@
   "max_drawdown_pct": 52.91
  },
  "stats": {
-  "trades": 33,
+  "trades": 34,
   "wins": 6,
-  "losses": 27,
-  "win_rate": 0.1818,
+  "losses": 28,
+  "win_rate": 0.1765,
   "avg_win_sol": 0.00863,
-  "avg_loss_sol": -0.00648,
+  "avg_loss_sol": -0.00625,
   "best": "MEME",
   "worst": "SATINU",
-  "chain_realized_sol": -0.123132,
-  "bot_reported_realized_sol": -0.123899,
+  "chain_realized_sol": -0.123187,
+  "bot_reported_realized_sol": -0.123954,
   "bookkeeping_mismatch": false,
-  "signals_total": 1273
+  "signals_total": 1274
  },
  "equity_history": [
   [
@@ -174,12 +174,32 @@
    0.176565
   ],
   [
-   1797175564,
+   1797175806,
    0.176565
   ]
  ],
  "open_positions": [],
  "closed_trades": [
+  {
+   "symbol": "1BILLIE",
+   "mint": "XKvjMPN6iQXQAAg1rcESaGbHLLnZMc4LD7Jt32rpump",
+   "opened": 1797175768.2313535,
+   "closed": 1797175771.1594987,
+   "held_s": 3,
+   "pnl_sol": -5.5e-05,
+   "pnl_pct": null,
+   "bot_pnl_sol": -5.5e-05,
+   "verified": false,
+   "mismatch": false,
+   "reasons": [
+    "buy failed"
+   ],
+   "peak_pct": 0.0,
+   "entry_mcap_usd": 3274,
+   "size_sol": 0,
+   "sigs": [],
+   "buy_sig": null
+  },
   {
    "symbol": "FARMIINK",
    "mint": "56rhSU6yvJhXePxqW97DCi4dLdGyDZ1kdhrP21v7pump",
@@ -724,7 +744,7 @@
     "sell burst (2.1 SOL from 3 sells in 3s)"
    ],
    "peak_pct": 4.3,
-   "entry_mcap_usd": 4206,
+   "entry_mcap_usd": null,
    "size_sol": 0.0302,
    "sigs": [
     "5ohscGmCyXEM"
@@ -913,6 +933,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-13T16:29:28+01:00",
+   "symbol": "1BILLIE",
+   "mint": "XKvjMPN6iQXQAAg1rcESaGbHLLnZMc4LD7Jt32rpump",
+   "mcap_usd": 3274,
+   "buyers_30s": 18,
+   "buyers_2m": 30,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-13T16:03:32+01:00",
    "symbol": "FARMIINK",
    "mint": "56rhSU6yvJhXePxqW97DCi4dLdGyDZ1kdhrP21v7pump",
@@ -1010,17 +1041,6 @@
    "action": "BUY",
    "result": "taken",
    "blocked": null
-  },
-  {
-   "time": "2026-12-13T13:39:16+01:00",
-   "symbol": "João",
-   "mint": "3bjKqrynXUs4ZWet6bL8h8ThwXVZwwRLfr4ZGmwhpump",
-   "mcap_usd": 3131,
-   "buyers_30s": 23,
-   "buyers_2m": 23,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
   }
  ],
  "strategy": {
@@ -1071,7 +1091,7 @@
   }
  },
  "lessons": {
-  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-13T16:22:32+01:00. Losses analysed: 27, wins: 5.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 6 (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.95 (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 11\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 85\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the default) when ",
+  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-13T16:29:33+01:00. Losses analysed: 27, wins: 5.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 6 (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.95 (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 11\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 85\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the default) when ",
   "adjustments": [
    {
     "ts": "2026-12-08T15:53:32+01:00",
