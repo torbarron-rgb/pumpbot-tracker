@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-13T09:42:06+01:00",
- "updated_ts": 1797151326,
+ "updated": "2026-12-13T09:51:43+01:00",
+ "updated_ts": 1797151903,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -9,20 +9,20 @@
   "live_ts": 1796740440
  },
  "mode": {
-  "kind": "paused",
-  "label": "BUYS PAUSED",
-  "detail": "New buys are paused (kill switch). Open positions are still managed.",
+  "kind": "offline",
+  "label": "OFFLINE",
+  "detail": "Bot process is not running or its status is stale.",
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 20069,
-  "status_age_s": 2
+  "uptime_s": 20317,
+  "status_age_s": 331
  },
  "balance": {
   "sol": 0.193137,
   "equity_sol": 0.193137,
   "usd": 11.19,
-  "sol_usd": 57.93
+  "sol_usd": 57.95
  },
  "pnl": {
   "sol": -0.106863,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.106559,
   "bot_reported_realized_sol": -0.106559,
   "bookkeeping_mismatch": false,
-  "signals_total": 1225
+  "signals_total": 1226
  },
  "equity_history": [
   [
@@ -98,7 +98,7 @@
    0.194785
   ],
   [
-   1797151326,
+   1797151903,
    0.193137
   ]
  ],
@@ -440,6 +440,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-13T09:45:33+01:00",
+   "symbol": "가나디",
+   "mint": "4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump",
+   "mcap_usd": 4252,
+   "buyers_30s": 62,
+   "buyers_2m": 62,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-13T09:32:27+01:00",
    "symbol": "Pferdnando",
    "mint": "2HkwhLWZUg42Hmz1UiatRpzZ6Dx8a3RM3iMfZweapump",
@@ -534,17 +545,6 @@
    "mcap_usd": 3131,
    "buyers_30s": 22,
    "buyers_2m": 24,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-13T08:51:00+01:00",
-   "symbol": "RARE",
-   "mint": "CBTqFnN1V3DRrjEWGYoAnBTSoycpNKTQzAZJk4k6pump",
-   "mcap_usd": 3729,
-   "buyers_30s": 41,
-   "buyers_2m": 52,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
