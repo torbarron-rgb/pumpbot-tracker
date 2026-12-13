@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-13T15:59:46+01:00",
- "updated_ts": 1797173986,
+ "updated": "2026-12-13T16:03:49+01:00",
+ "updated_ts": 1797174229,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,24 +15,24 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 1349,
-  "status_age_s": 1
+  "uptime_s": 1589,
+  "status_age_s": 4
  },
  "balance": {
-  "sol": 0.159512,
-  "equity_sol": 0.159512,
-  "usd": 9.19,
-  "sol_usd": 57.62
+  "sol": 0.129563,
+  "equity_sol": 0.16492,
+  "usd": 9.51,
+  "sol_usd": 57.66
  },
  "pnl": {
-  "sol": -0.140488,
-  "usd": -8.09,
-  "pct": -46.83,
-  "today_sol": -0.035273,
-  "today_usd": -2.03,
-  "today_pct": -18.11,
+  "sol": -0.13508,
+  "usd": -7.79,
+  "pct": -45.03,
+  "today_sol": -0.029865,
+  "today_usd": -1.72,
+  "today_pct": -15.33,
   "peak_sol": 0.3,
-  "max_drawdown_pct": 52.91
+  "max_drawdown_pct": 56.81
  },
  "stats": {
   "trades": 32,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.140185,
   "bot_reported_realized_sol": -0.140952,
   "bookkeeping_mismatch": false,
-  "signals_total": 1272
+  "signals_total": 1273
  },
  "equity_history": [
   [
@@ -170,11 +170,31 @@
    0.159512
   ],
   [
-   1797173986,
-   0.159512
+   1797174212,
+   0.129563
+  ],
+  [
+   1797174228,
+   0.148511
+  ],
+  [
+   1797174229,
+   0.16492
   ]
  ],
- "open_positions": [],
+ "open_positions": [
+  {
+   "symbol": "FARMIINK",
+   "mint": "56rhSU6yvJhXePxqW97DCi4dLdGyDZ1kdhrP21v7pump",
+   "opened": "2026-12-13T16:03:33+01:00",
+   "size_sol": 0.0299,
+   "pnl_pct": 24.5,
+   "unrealized_sol": 0.00541,
+   "held_s": 12,
+   "peak_pct": null,
+   "mcap_usd": 3823
+  }
+ ],
  "closed_trades": [
   {
    "symbol": "penisguу",
@@ -886,6 +906,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-13T16:03:32+01:00",
+   "symbol": "FARMIINK",
+   "mint": "56rhSU6yvJhXePxqW97DCi4dLdGyDZ1kdhrP21v7pump",
+   "mcap_usd": 3073,
+   "buyers_30s": 17,
+   "buyers_2m": 25,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-13T15:59:26+01:00",
    "symbol": "penisguу",
    "mint": "7GaCBejqo3BcShMo2EEUDKpj7oC59P9VsxF4VYhyJhsV",
@@ -980,17 +1011,6 @@
    "mcap_usd": 3131,
    "buyers_30s": 23,
    "buyers_2m": 23,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
-  },
-  {
-   "time": "2026-12-13T13:34:37+01:00",
-   "symbol": "ass",
-   "mint": "7MtsWnGzipNNiESkZXZYovmoCoZ8UHz9KTbncb91pump",
-   "mcap_usd": 3324,
-   "buyers_30s": 50,
-   "buyers_2m": 50,
    "action": "BUY",
    "result": "taken",
    "blocked": null
