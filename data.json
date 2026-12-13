@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-13T22:57:50+01:00",
- "updated_ts": 1797199070,
+ "updated": "2026-12-13T23:09:54+01:00",
+ "updated_ts": 1797199795,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 205,
-  "status_age_s": 0
+  "uptime_s": 925,
+  "status_age_s": 5
  },
  "balance": {
   "sol": 0.165075,
   "equity_sol": 0.165075,
-  "usd": 9.53,
-  "sol_usd": 57.72
+  "usd": 9.51,
+  "sol_usd": 57.59
  },
  "pnl": {
   "sol": -0.134925,
-  "usd": -7.79,
+  "usd": -7.77,
   "pct": -44.98,
   "today_sol": -0.02971,
   "today_usd": -1.71,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.134326,
   "bot_reported_realized_sol": -0.135388,
   "bookkeeping_mismatch": false,
-  "signals_total": 1284
+  "signals_total": 1285
  },
  "equity_history": [
   [
@@ -210,7 +210,7 @@
    0.157215
   ],
   [
-   1797199070,
+   1797199795,
    0.165075
   ]
  ],
@@ -1183,6 +1183,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-13T23:03:10+01:00",
+   "symbol": "BIONIC",
+   "mint": "EZkvKRwE3LdiEypZkzZCCroUXAyNvjEVvQ8q12gnc2dy",
+   "mcap_usd": 3656,
+   "buyers_30s": 46,
+   "buyers_2m": 46,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-13T22:12:30+01:00",
    "symbol": "AI",
    "mint": "C6nf5roWcJJQmaRjHDMmJdopekfyB4VPehHtobEUpump",
@@ -1277,17 +1288,6 @@
    "mcap_usd": 3244,
    "buyers_30s": 31,
    "buyers_2m": 31,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
-  },
-  {
-   "time": "2026-12-13T16:32:37+01:00",
-   "symbol": "OTIS",
-   "mint": "C23DfBapPU9rLkjTy1nVBrVFkEDNYz1hwQpmuysVpump",
-   "mcap_usd": 3325,
-   "buyers_30s": 26,
-   "buyers_2m": 26,
    "action": "BUY",
    "result": "taken",
    "blocked": null
