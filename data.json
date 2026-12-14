@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-14T07:58:47+01:00",
- "updated_ts": 1797231527,
+ "updated": "2026-12-14T08:10:51+01:00",
+ "updated_ts": 1797232252,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -9,24 +9,24 @@
   "live_ts": 1796740440
  },
  "mode": {
-  "kind": "halted",
-  "label": "HALTED",
-  "detail": "equity 0.1338 below floor 0.1500 SOL - kill switch",
+  "kind": "live",
+  "label": "LIVE",
+  "detail": "Trading live with real SOL.",
   "armed": true,
-  "kill": true,
+  "kill": false,
   "panic": false,
-  "uptime_s": 32658,
-  "status_age_s": 5
+  "uptime_s": 170,
+  "status_age_s": 3
  },
  "balance": {
   "sol": 0.161395,
   "equity_sol": 0.161395,
-  "usd": 9.35,
-  "sol_usd": 57.92
+  "usd": 9.38,
+  "sol_usd": 58.14
  },
  "pnl": {
   "sol": -0.138605,
-  "usd": -8.03,
+  "usd": -8.06,
   "pct": -46.2,
   "today_sol": 0.00418,
   "today_usd": 0.24,
@@ -226,7 +226,7 @@
    0.133811
   ],
   [
-   1797231527,
+   1797232252,
    0.161395
   ]
  ],
@@ -1464,7 +1464,7 @@
   }
  },
  "lessons": {
-  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-14T07:56:24+01:00. Losses analysed: 34, wins: 7.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 6 (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.85 (learned) (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 14\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 94\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the defa",
+  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-14T08:07:59+01:00. Losses analysed: 34, wins: 7.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 6 (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.85 (learned) (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 14\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 94\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the defa",
   "adjustments": [
    {
     "ts": "2026-12-08T17:44:41+01:00",
