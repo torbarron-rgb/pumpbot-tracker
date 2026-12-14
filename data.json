@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-14T08:35:37+01:00",
- "updated_ts": 1797233738,
+ "updated": "2026-12-14T08:48:45+01:00",
+ "updated_ts": 1797234526,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 1659,
-  "status_age_s": 1
+  "uptime_s": 2444,
+  "status_age_s": 4
  },
  "balance": {
   "sol": 0.161862,
   "equity_sol": 0.161862,
-  "usd": 9.38,
-  "sol_usd": 57.95
+  "usd": 9.36,
+  "sol_usd": 57.8
  },
  "pnl": {
   "sol": -0.138138,
-  "usd": -8.01,
+  "usd": -7.98,
   "pct": -46.05,
   "today_sol": 0.004647,
   "today_usd": 0.27,
@@ -230,7 +230,7 @@
    0.131445
   ],
   [
-   1797233738,
+   1797234526,
    0.161862
   ]
  ],
