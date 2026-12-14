@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-14T03:15:52+01:00",
- "updated_ts": 1797214552,
+ "updated": "2026-12-14T03:28:31+01:00",
+ "updated_ts": 1797215312,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 15684,
-  "status_age_s": 4
+  "uptime_s": 16446,
+  "status_age_s": 1
  },
  "balance": {
   "sol": 0.16502,
   "equity_sol": 0.16502,
-  "usd": 9.44,
-  "sol_usd": 57.22
+  "usd": 9.52,
+  "sol_usd": 57.69
  },
  "pnl": {
   "sol": -0.13498,
-  "usd": -7.72,
+  "usd": -7.79,
   "pct": -44.99,
   "today_sol": 0.007805,
   "today_usd": 0.45,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.134381,
   "bot_reported_realized_sol": -0.135443,
   "bookkeeping_mismatch": false,
-  "signals_total": 1287
+  "signals_total": 1288
  },
  "equity_history": [
   [
@@ -210,7 +210,7 @@
    0.157215
   ],
   [
-   1797214552,
+   1797215312,
    0.16502
   ]
  ],
@@ -1203,6 +1203,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-14T03:17:47+01:00",
+   "symbol": "LILY",
+   "mint": "6EeWaG4XCLX39e8ZykBgQn5j4mgQVmn6yPwBMD7Upump",
+   "mcap_usd": 4378,
+   "buyers_30s": 51,
+   "buyers_2m": 51,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-14T01:07:05+01:00",
    "symbol": "SHITCOINERS",
    "mint": "FjJTqC2PgREDxMDn4Vx7frr5YeBu9n1McqU71j9apump",
@@ -1297,17 +1308,6 @@
    "mcap_usd": 3482,
    "buyers_30s": 34,
    "buyers_2m": 34,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
-  },
-  {
-   "time": "2026-12-13T17:10:52+01:00",
-   "symbol": "POD",
-   "mint": "62QKJCLCbpRkELmhfJZr9r7gWs6FQLegrsYBYwCXpump",
-   "mcap_usd": 3127,
-   "buyers_30s": 33,
-   "buyers_2m": 33,
    "action": "BUY",
    "result": "taken",
    "blocked": null
