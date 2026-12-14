@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-14T06:25:48+01:00",
- "updated_ts": 1797225948,
+ "updated": "2026-12-14T06:42:12+01:00",
+ "updated_ts": 1797226932,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,38 +15,38 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 27081,
-  "status_age_s": 2
+  "uptime_s": 28064,
+  "status_age_s": 4
  },
  "balance": {
-  "sol": 0.166377,
-  "equity_sol": 0.166377,
-  "usd": 9.64,
-  "sol_usd": 57.94
+  "sol": 0.163759,
+  "equity_sol": 0.163759,
+  "usd": 9.45,
+  "sol_usd": 57.71
  },
  "pnl": {
-  "sol": -0.133623,
-  "usd": -7.74,
-  "pct": -44.54,
-  "today_sol": 0.009162,
-  "today_usd": 0.53,
-  "today_pct": 5.83,
+  "sol": -0.136241,
+  "usd": -7.86,
+  "pct": -45.41,
+  "today_sol": 0.006544,
+  "today_usd": 0.38,
+  "today_pct": 4.16,
   "peak_sol": 0.3,
   "max_drawdown_pct": 52.91
  },
  "stats": {
-  "trades": 47,
+  "trades": 48,
   "wins": 8,
-  "losses": 39,
-  "win_rate": 0.1702,
+  "losses": 40,
+  "win_rate": 0.1667,
   "avg_win_sol": 0.00677,
-  "avg_loss_sol": -0.0048,
+  "avg_loss_sol": -0.00474,
   "best": "MEME",
   "worst": "SATINU",
-  "chain_realized_sol": -0.133025,
-  "bot_reported_realized_sol": -0.134087,
+  "chain_realized_sol": -0.135642,
+  "bot_reported_realized_sol": -0.136704,
   "bookkeeping_mismatch": false,
-  "signals_total": 1292
+  "signals_total": 1293
  },
  "equity_history": [
   [
@@ -218,12 +218,34 @@
    0.166377
   ],
   [
-   1797225948,
-   0.166377
+   1797226932,
+   0.163759
   ]
  ],
  "open_positions": [],
  "closed_trades": [
+  {
+   "symbol": "PEBBS",
+   "mint": "4KzHif4q5XLUk6d4xGsSqRWYGSDm3hPvzEchmbMhpump",
+   "opened": 1797226522.581016,
+   "closed": 1797226525.5363522,
+   "held_s": 3,
+   "pnl_sol": -0.002617,
+   "pnl_pct": -8.7,
+   "bot_pnl_sol": -0.002617,
+   "verified": false,
+   "mismatch": false,
+   "reasons": [
+    "top holder dumped 1.29 SOL"
+   ],
+   "peak_pct": 0.3,
+   "entry_mcap_usd": 3010,
+   "size_sol": 0.0299,
+   "sigs": [
+    "2ioUTQXoudpW"
+   ],
+   "buy_sig": "2ioUTQXoudpWNF5Mg83eZN6mCozHZjTucEhU78KDYp4QUDAMnqiGHoGJR1rzFi7dFAuoV13TbgLQNQxx3L8d2sx4"
+  },
   {
    "symbol": "SUCKS",
    "mint": "FZ2n6iUw7FwhuB2L6cRpXgPs8ch6D2c8P3K4Uxm4pump",
@@ -757,7 +779,7 @@
     "sell burst (2.1 SOL from 6 sells in 3s)"
    ],
    "peak_pct": 6.2,
-   "entry_mcap_usd": 3324,
+   "entry_mcap_usd": null,
    "size_sol": 0.0301,
    "sigs": [
     "4mYEW1t8a9wb"
@@ -1254,6 +1276,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-14T06:35:21+01:00",
+   "symbol": "PEBBS",
+   "mint": "4KzHif4q5XLUk6d4xGsSqRWYGSDm3hPvzEchmbMhpump",
+   "mcap_usd": 3010,
+   "buyers_30s": 32,
+   "buyers_2m": 32,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-14T06:02:43+01:00",
    "symbol": "SUCKS",
    "mint": "FZ2n6iUw7FwhuB2L6cRpXgPs8ch6D2c8P3K4Uxm4pump",
@@ -1351,17 +1384,6 @@
    "action": "BUY",
    "result": "taken",
    "blocked": null
-  },
-  {
-   "time": "2026-12-13T21:11:23+01:00",
-   "symbol": "Chunky",
-   "mint": "E3nGjaYGdEh8ooFFCxHCC7ZquGU4xmM4BxWjzNm8hCf5",
-   "mcap_usd": 3775,
-   "buyers_30s": 31,
-   "buyers_2m": 31,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
   }
  ],
  "strategy": {
@@ -1412,21 +1434,8 @@
   }
  },
  "lessons": {
-  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-14T06:25:18+01:00. Losses analysed: 32, wins: 7.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 6 (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.85 (learned) (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 12\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 88\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the defa",
+  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-14T06:35:25+01:00. Losses analysed: 33, wins: 7.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 6 (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.85 (learned) (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 13\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 89\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the defa",
   "adjustments": [
-   {
-    "ts": "2026-12-08T17:27:29+01:00",
-    "param": "max_creator_pct",
-    "old": 9,
-    "new": 8,
-    "bounds": [
-     4,
-     10
-    ],
-    "direction": "tighten",
-    "reason": "live loss shep: rug / dev sell",
-    "trade": "9UWCS4fF2yXLLo9YzPEoJ9iXKmKCEm7VhjeAyAKSzzvc"
-   },
    {
     "ts": "2026-12-08T17:28:29+01:00",
     "action": "no_change",
@@ -1598,6 +1607,12 @@
     "action": "no_change",
     "reason": "live loss AI only -9.2% (< 15.0% threshold)",
     "trade": "C6nf5roWcJJQmaRjHDMmJdopekfyB4VPehHtobEUpump"
+   },
+   {
+    "ts": "2026-12-14T06:35:25+01:00",
+    "action": "no_change",
+    "reason": "live loss PEBBS only -8.7% (< 15.0% threshold)",
+    "trade": "4KzHif4q5XLUk6d4xGsSqRWYGSDm3hPvzEchmbMhpump"
    }
   ]
  },
