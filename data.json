@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-14T05:51:14+01:00",
- "updated_ts": 1797223875,
+ "updated": "2026-12-14T06:03:18+01:00",
+ "updated_ts": 1797224598,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,14 +15,14 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 25010,
-  "status_age_s": 1
+  "uptime_s": 25730,
+  "status_age_s": 3
  },
  "balance": {
   "sol": 0.164965,
   "equity_sol": 0.164965,
-  "usd": 9.55,
-  "sol_usd": 57.92
+  "usd": 9.56,
+  "sol_usd": 57.94
  },
  "pnl": {
   "sol": -0.135035,
@@ -35,18 +35,18 @@
   "max_drawdown_pct": 52.91
  },
  "stats": {
-  "trades": 46,
-  "wins": 7,
+  "trades": 47,
+  "wins": 8,
   "losses": 39,
-  "win_rate": 0.1522,
-  "avg_win_sol": 0.00753,
+  "win_rate": 0.1702,
+  "avg_win_sol": 0.00677,
   "avg_loss_sol": -0.0048,
   "best": "MEME",
   "worst": "SATINU",
-  "chain_realized_sol": -0.134436,
-  "bot_reported_realized_sol": -0.135498,
+  "chain_realized_sol": -0.133025,
+  "bot_reported_realized_sol": -0.134087,
   "bookkeeping_mismatch": false,
-  "signals_total": 1290
+  "signals_total": 1292
  },
  "equity_history": [
   [
@@ -210,12 +210,43 @@
    0.157215
   ],
   [
-   1797223875,
+   1797224568,
+   0.156829
+  ],
+  [
+   1797224569,
+   0.166377
+  ],
+  [
+   1797224598,
    0.164965
   ]
  ],
  "open_positions": [],
  "closed_trades": [
+  {
+   "symbol": "SUCKS",
+   "mint": "FZ2n6iUw7FwhuB2L6cRpXgPs8ch6D2c8P3K4Uxm4pump",
+   "opened": 1797224564.6300986,
+   "closed": 1797224570.9018116,
+   "held_s": 6,
+   "pnl_sol": 0.001411,
+   "pnl_pct": 4.7,
+   "bot_pnl_sol": 0.001411,
+   "verified": true,
+   "mismatch": false,
+   "reasons": [
+    "take profit tier 1 (+30%)",
+    "stop loss -36.3%"
+   ],
+   "peak_pct": 57.3,
+   "entry_mcap_usd": 3327,
+   "size_sol": 0.0299,
+   "sigs": [
+    "2VxCGgJ17eD5"
+   ],
+   "buy_sig": "2VxCGgJ17eD5AZesgQAB9RTXDQSXFkmqW62S38i81H6z1FmBNr7DPpBBZ69yFtgG1yupXMLjKngEVJJXUd9oewhz"
+  },
   {
    "symbol": "JAM ",
    "mint": "BhFKKuXM5qZ9JJBkP6SGPoiEMELcMwJRF2mpx2oSpump",
@@ -748,7 +779,7 @@
     "sell burst (2.7 SOL from 3 sells in 3s)"
    ],
    "peak_pct": 0.0,
-   "entry_mcap_usd": 6731,
+   "entry_mcap_usd": null,
    "size_sol": 0.0299,
    "sigs": [
     "vfgimiHFcHeE"
@@ -1223,6 +1254,28 @@
  ],
  "signals": [
   {
+   "time": "2026-12-14T06:02:43+01:00",
+   "symbol": "SUCKS",
+   "mint": "FZ2n6iUw7FwhuB2L6cRpXgPs8ch6D2c8P3K4Uxm4pump",
+   "mcap_usd": 3327,
+   "buyers_30s": 46,
+   "buyers_2m": 46,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
+   "time": "2026-12-14T06:02:03+01:00",
+   "symbol": "eepy",
+   "mint": "CYqoVhWa7f7kTo6AJEpxqKSuBSkrXHUBgqR8zDnMpump",
+   "mcap_usd": 3475,
+   "buyers_30s": 38,
+   "buyers_2m": 38,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-14T05:37:54+01:00",
    "symbol": "HUDL",
    "mint": "9TMvfirgvt3npYFoEJUDxbmeJRR1pS17Ls49UMnMpump",
@@ -1309,28 +1362,6 @@
    "action": "BUY",
    "result": "taken",
    "blocked": null
-  },
-  {
-   "time": "2026-12-13T19:31:19+01:00",
-   "symbol": "NODE2",
-   "mint": "GqMgXat7hD2crxUzmSKSSdkTYnLoHtmtbpuX1uyopump",
-   "mcap_usd": 3107,
-   "buyers_30s": 25,
-   "buyers_2m": 25,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
-  },
-  {
-   "time": "2026-12-13T19:30:37+01:00",
-   "symbol": "ANZEM",
-   "mint": "6HG9rZV1dq6HwZRhpU7dHi1AvKwXyx5xHGJoGVCwpump",
-   "mcap_usd": 3422,
-   "buyers_30s": 15,
-   "buyers_2m": 25,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
   }
  ],
  "strategy": {
@@ -1381,7 +1412,7 @@
   }
  },
  "lessons": {
-  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-14T05:37:54+01:00. Losses analysed: 32, wins: 6.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 6 (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.85 (learned) (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 12\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 88\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the defa",
+  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-14T06:02:50+01:00. Losses analysed: 32, wins: 7.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 6 (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.85 (learned) (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 12\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 88\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never past the defa",
   "adjustments": [
    {
     "ts": "2026-12-08T17:27:29+01:00",
