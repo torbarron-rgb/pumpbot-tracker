@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-15T09:46:18+01:00",
- "updated_ts": 1797324378,
+ "updated": "2026-12-15T09:50:35+01:00",
+ "updated_ts": 1797324636,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -9,24 +9,24 @@
   "live_ts": 1796740440
  },
  "mode": {
-  "kind": "offline",
-  "label": "OFFLINE",
-  "detail": "Bot process is not running or its status is stale.",
+  "kind": "live",
+  "label": "LIVE",
+  "detail": "Trading live with real SOL.",
   "armed": true,
-  "kill": true,
+  "kill": false,
   "panic": false,
-  "uptime_s": 88028,
+  "uptime_s": 255,
   "status_age_s": 1
  },
  "balance": {
   "sol": 0.140973,
   "equity_sol": 0.140973,
-  "usd": 7.77,
-  "sol_usd": 55.14
+  "usd": 7.82,
+  "sol_usd": 55.47
  },
  "pnl": {
   "sol": -0.159027,
-  "usd": -8.77,
+  "usd": -8.82,
   "pct": -53.01,
   "today_sol": 0.018776,
   "today_usd": 1.04,
@@ -246,7 +246,7 @@
    0.140973
   ],
   [
-   1797324378,
+   1797324636,
    0.140973
   ]
  ],
@@ -1507,7 +1507,7 @@
   "max_concurrent": 3,
   "daily_loss_limit_sol": 0.11,
   "equity_floor_fraction": 0.5,
-  "equity_floor_sol": 0.15,
+  "equity_floor_sol": 0.03,
   "fee_reserve_sol": 0.015,
   "entry": {
    "min_unique_buyers_short": 15,
