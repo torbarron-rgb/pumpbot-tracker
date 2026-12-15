@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-15T03:09:23+01:00",
- "updated_ts": 1797300564,
+ "updated": "2026-12-15T03:23:19+01:00",
+ "updated_ts": 1797301400,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,21 +15,21 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 64215,
+  "uptime_s": 65050,
   "status_age_s": 1
  },
  "balance": {
   "sol": 0.140973,
   "equity_sol": 0.140973,
-  "usd": 7.86,
-  "sol_usd": 55.73
+  "usd": 7.82,
+  "sol_usd": 55.45
  },
  "pnl": {
   "sol": -0.159027,
-  "usd": -8.86,
+  "usd": -8.82,
   "pct": -53.01,
   "today_sol": 0.018776,
-  "today_usd": 1.05,
+  "today_usd": 1.04,
   "today_pct": 15.37,
   "peak_sol": 0.3,
   "max_drawdown_pct": 59.27
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.158427,
   "bot_reported_realized_sol": -0.159489,
   "bookkeeping_mismatch": false,
-  "signals_total": 1311
+  "signals_total": 1312
  },
  "equity_history": [
   [
@@ -242,7 +242,7 @@
    0.122197
   ],
   [
-   1797300564,
+   1797301400,
    0.140973
   ]
  ],
@@ -1388,6 +1388,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-15T03:10:23+01:00",
+   "symbol": "ceme",
+   "mint": "Fuunnhq8nmxZd3WxMmRL9pmse7AjumM9quv6AXk2pump",
+   "mcap_usd": 3817,
+   "buyers_30s": 31,
+   "buyers_2m": 31,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-15T01:20:59+01:00",
    "symbol": "AI",
    "mint": "CjajtogUXmrDLzwrrSaxSAX2HFVR9cAGngYxDPg3pump",
@@ -1482,17 +1493,6 @@
    "mcap_usd": 3642,
    "buyers_30s": 35,
    "buyers_2m": 35,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-14T18:03:03+01:00",
-   "symbol": "APE",
-   "mint": "FxBYuXBLgFj3QRcok9XmngzvDu7H1YPhPH5MArR7pump",
-   "mcap_usd": 3339,
-   "buyers_30s": 21,
-   "buyers_2m": 21,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
