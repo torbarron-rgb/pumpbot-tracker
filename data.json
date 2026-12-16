@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-16T13:12:44+01:00",
- "updated_ts": 1797423164,
+ "updated": "2026-12-16T13:28:23+01:00",
+ "updated_ts": 1797424104,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -9,24 +9,24 @@
   "live_ts": 1796740440
  },
  "mode": {
-  "kind": "offline",
-  "label": "OFFLINE",
-  "detail": "Bot process is not running or its status is stale.",
+  "kind": "live",
+  "label": "LIVE",
+  "detail": "Trading live with real SOL.",
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 98315,
-  "status_age_s": 469
+  "uptime_s": 99719,
+  "status_age_s": 5
  },
  "balance": {
   "sol": 0.129616,
   "equity_sol": 0.129616,
   "usd": 7.17,
-  "sol_usd": 55.34
+  "sol_usd": 55.31
  },
  "pnl": {
   "sol": -0.170384,
-  "usd": -9.43,
+  "usd": -9.42,
   "pct": -56.79,
   "today_sol": -0.001838,
   "today_usd": -0.1,
@@ -274,7 +274,7 @@
    0.129616
   ],
   [
-   1797423164,
+   1797424104,
    0.129616
   ]
  ],
