@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-16T06:22:05+01:00",
- "updated_ts": 1797398526,
+ "updated": "2026-12-16T06:30:14+01:00",
+ "updated_ts": 1797399014,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,14 +15,14 @@
   "armed": true,
   "kill": false,
   "panic": false,
-  "uptime_s": 74145,
-  "status_age_s": 1
+  "uptime_s": 74634,
+  "status_age_s": 0
  },
  "balance": {
   "sol": 0.132584,
   "equity_sol": 0.132584,
   "usd": 7.42,
-  "sol_usd": 55.98
+  "sol_usd": 55.99
  },
  "pnl": {
   "sol": -0.167416,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.166816,
   "bot_reported_realized_sol": -0.167878,
   "bookkeeping_mismatch": false,
-  "signals_total": 1319
+  "signals_total": 1320
  },
  "equity_history": [
   [
@@ -270,7 +270,7 @@
    0.132584
   ],
   [
-   1797398526,
+   1797399014,
    0.132584
   ]
  ],
@@ -1504,6 +1504,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-16T06:25:40+01:00",
+   "symbol": "MR",
+   "mint": "46Ygekqq3uRsa1cUUv5E8uxTaR8PAnocub1BXCNXpump",
+   "mcap_usd": 3116,
+   "buyers_30s": 31,
+   "buyers_2m": 31,
+   "action": "BUY",
+   "result": "taken",
+   "blocked": null
+  },
+  {
    "time": "2026-12-16T05:47:43+01:00",
    "symbol": "chipto",
    "mint": "2crumgB2j57YUCceuTyvz9vhAK5QEUX2TpmfmPEwpump",
@@ -1601,17 +1612,6 @@
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-15T01:03:17+01:00",
-   "symbol": "FATIGUE",
-   "mint": "48ATwBhEGtJukih51xUfRt5v8vvdA9WikhrEzjnBpkjW",
-   "mcap_usd": 3959,
-   "buyers_30s": 38,
-   "buyers_2m": 47,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
   }
  ],
  "strategy": {
@@ -1662,7 +1662,7 @@
   }
  },
  "lessons": {
-  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-16T05:47:55+01:00. Losses analysed: 39, wins: 9.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 4 (learned) (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.85 (learned) (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 17\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 98\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never pas",
+  "summary_md": "# pumpbot - what it has learned\n\nUpdated 2026-12-16T06:26:26+01:00. Losses analysed: 39, wins: 9.\n\n## Entry filters now in force (learned value vs. human default, hard bounds)\n\n- `max_bundled_buyer_frac` = 0.65 (learned) (default 0.75, bounds 0.5-0.75, step 0.05)\n- `max_creator_pct` = 4 (learned) (default 6, bounds 4-10, step 1)\n- `max_entry_drift_pct` = 6 (default 6, bounds 4-6, step 1)\n- `max_known_dumpers` = 2 (default 2, bounds 0-2, step 1)\n- `max_runup_10s` = 1.5 (default 1.5, bounds 1.2-1.5, step 0.05)\n- `max_runup_60s` = 1.85 (learned) (default 1.95, bounds 1.8-2.5, step 0.1)\n- `max_top3_volume_share` = 0.6 (default 0.6, bounds 0.4-0.6, step 0.05)\n- `min_buyers_10s` = 2 (default 2, bounds 2-4, step 1)\n- `min_holders` = 18 (default 18, bounds 15-35, step 5)\n- `min_unique_buyers_short` = 15 (default 15, bounds 6-20, step 1)\n\n## Blacklists\n\n- Creator wallets that rugged before (their new coins are skipped): 17\n- Known dump wallets (coins with more than `max_known_dumpers` of them buying are skipped): 98\n\n## Never changed by learning\n\nPosition size, max concurrent positions, daily loss limit, equity floor (kill switch), fee reserve.\nFilters are only loosened (one step, never pas",
   "adjustments": [
    {
     "ts": "2026-12-13T13:12:24+01:00",
