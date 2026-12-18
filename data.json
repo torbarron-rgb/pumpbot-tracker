@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-18T11:18:02+01:00",
- "updated_ts": 1797589083,
+ "updated": "2026-12-18T11:32:53+01:00",
+ "updated_ts": 1797589974,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,8 +15,8 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 264697,
-  "status_age_s": 6
+  "uptime_s": 265593,
+  "status_age_s": 1
  },
  "balance": {
   "sol": 0.000419,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.17437,
   "bot_reported_realized_sol": -0.175432,
   "bookkeeping_mismatch": false,
-  "signals_total": 1332
+  "signals_total": 1333
  },
  "equity_history": [
   [
@@ -282,7 +282,7 @@
    0.095082
   ],
   [
-   1797589083,
+   1797589974,
    0.013177
   ]
  ],
@@ -294,7 +294,7 @@
    "size_sol": 0.0299,
    "pnl_pct": -55.1,
    "unrealized_sol": -0.13882,
-   "held_s": 141446,
+   "held_s": 142342,
    "peak_pct": null,
    "mcap_usd": 1538
   }
@@ -1572,6 +1572,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-18T11:32:52+01:00",
+   "symbol": "Marin",
+   "mint": "Ads6sfMJo3jFP5y2m9kG3CpaFBmddK5mXFJ9vRd9pump",
+   "mcap_usd": 3057,
+   "buyers_30s": 27,
+   "buyers_2m": 33,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-18T06:07:17+01:00",
    "symbol": "SEEDS",
    "mint": "n4iMuL7p6fQdQm65jLoYPsCNb9rFmiH49ivq7Hypump",
@@ -1666,17 +1677,6 @@
    "mcap_usd": 3042,
    "buyers_30s": 32,
    "buyers_2m": 32,
-   "action": "BUY",
-   "result": "taken",
-   "blocked": null
-  },
-  {
-   "time": "2026-12-16T11:23:18+01:00",
-   "symbol": "PICO",
-   "mint": "E7SYUkN1akuV3ZWohTtdWiAo91vch6nJZLGbehWRpump",
-   "mcap_usd": 3533,
-   "buyers_30s": 16,
-   "buyers_2m": 47,
    "action": "BUY",
    "result": "taken",
    "blocked": null
