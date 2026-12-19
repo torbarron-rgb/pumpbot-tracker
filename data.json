@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-19T08:43:32+01:00",
- "updated_ts": 1797666212,
+ "updated": "2026-12-19T08:54:34+01:00",
+ "updated_ts": 1797666875,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -9,20 +9,20 @@
   "live_ts": 1796740440
  },
  "mode": {
-  "kind": "halted",
-  "label": "HALTED",
-  "detail": "equity 0.0288 at/below floor 0.0300 SOL - kill switch",
+  "kind": "offline",
+  "label": "OFFLINE",
+  "detail": "Bot process is not running or its status is stale.",
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 341829,
-  "status_age_s": 3
+  "uptime_s": 342071,
+  "status_age_s": 424
  },
  "balance": {
   "sol": 0.000419,
   "equity_sol": 0.013177,
   "usd": 0.79,
-  "sol_usd": 60.31
+  "sol_usd": 60.3
  },
  "pnl": {
   "sol": -0.286823,
@@ -282,7 +282,7 @@
    0.095082
   ],
   [
-   1797666212,
+   1797666875,
    0.013177
   ]
  ],
@@ -294,7 +294,7 @@
    "size_sol": 0.0299,
    "pnl_pct": -55.1,
    "unrealized_sol": -0.13882,
-   "held_s": 218578,
+   "held_s": 218820,
    "peak_pct": null,
    "mcap_usd": 1686
   }
