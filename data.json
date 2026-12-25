@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-25T21:03:43+01:00",
- "updated_ts": 1798229023,
+ "updated": "2026-12-25T21:23:51+01:00",
+ "updated_ts": 1798230232,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 904639,
-  "status_age_s": 4
+  "uptime_s": 905847,
+  "status_age_s": 5
  },
  "balance": {
   "sol": 0.000419,
   "equity_sol": 0.013177,
   "usd": 0.8,
-  "sol_usd": 60.97
+  "sol_usd": 60.94
  },
  "pnl": {
   "sol": -0.286823,
-  "usd": -17.49,
+  "usd": -17.48,
   "pct": -95.61,
   "today_sol": -0.081905,
   "today_usd": -4.99,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.17437,
   "bot_reported_realized_sol": -0.175432,
   "bookkeeping_mismatch": false,
-  "signals_total": 1373
+  "signals_total": 1374
  },
  "equity_history": [
   [
@@ -282,7 +282,7 @@
    0.095082
   ],
   [
-   1798229023,
+   1798230232,
    0.013177
   ]
  ],
@@ -294,9 +294,9 @@
    "size_sol": 0.0299,
    "pnl_pct": -55.1,
    "unrealized_sol": -0.13882,
-   "held_s": 781388,
+   "held_s": 782596,
    "peak_pct": null,
-   "mcap_usd": 1705
+   "mcap_usd": 1704
   }
  ],
  "closed_trades": [
@@ -1572,6 +1572,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-25T21:05:06+01:00",
+   "symbol": "Stockjar",
+   "mint": "KRutK5zxG5JPVFwUeRjhfJZebLKBwnUqfnU4bpapump",
+   "mcap_usd": 3189,
+   "buyers_30s": 22,
+   "buyers_2m": 29,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-25T15:28:04+01:00",
    "symbol": "SIXSEVEN",
    "mint": "6Rs7Qc5RDiHcHKMqFx7pGQ1rQ9yU2FVmbevwcPsYpump",
@@ -1666,17 +1677,6 @@
    "mcap_usd": 3463,
    "buyers_30s": 33,
    "buyers_2m": 33,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-24T13:42:13+01:00",
-   "symbol": "WINTER",
-   "mint": "G9k4qomSs8PqqMHzbi7G4utXyRuxAC4JrnPvV6ANA2pG",
-   "mcap_usd": 3251,
-   "buyers_30s": 51,
-   "buyers_2m": 51,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
