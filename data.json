@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-27T13:23:32+01:00",
- "updated_ts": 1798374213,
+ "updated": "2026-12-27T13:36:38+01:00",
+ "updated_ts": 1798374998,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,18 +15,18 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 1049828,
-  "status_age_s": 5
+  "uptime_s": 1050614,
+  "status_age_s": 4
  },
  "balance": {
   "sol": 0.000419,
   "equity_sol": 0.013177,
-  "usd": 0.8,
-  "sol_usd": 60.34
+  "usd": 0.79,
+  "sol_usd": 60.32
  },
  "pnl": {
   "sol": -0.286823,
-  "usd": -17.31,
+  "usd": -17.3,
   "pct": -95.61,
   "today_sol": -0.081905,
   "today_usd": -4.94,
@@ -282,7 +282,7 @@
    0.095082
   ],
   [
-   1798374213,
+   1798374998,
    0.013177
   ]
  ],
@@ -294,9 +294,9 @@
    "size_sol": 0.0299,
    "pnl_pct": -55.1,
    "unrealized_sol": -0.13882,
-   "held_s": 926577,
+   "held_s": 927363,
    "peak_pct": null,
-   "mcap_usd": 1687
+   "mcap_usd": 1686
   }
  ],
  "closed_trades": [
