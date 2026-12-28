@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-28T17:24:48+01:00",
- "updated_ts": 1798475088,
+ "updated": "2026-12-28T17:37:05+01:00",
+ "updated_ts": 1798475825,
  "wallet": "CiVLxyHxyHa7bNhVZqLa3MzsW4g93tS6ntrAK16r6js2",
  "start": {
   "sol": 0.3,
@@ -15,8 +15,8 @@
   "armed": true,
   "kill": true,
   "panic": false,
-  "uptime_s": 1150704,
-  "status_age_s": 4
+  "uptime_s": 1151444,
+  "status_age_s": 1
  },
  "balance": {
   "sol": 0.000419,
@@ -46,7 +46,7 @@
   "chain_realized_sol": -0.17437,
   "bot_reported_realized_sol": -0.175432,
   "bookkeeping_mismatch": false,
-  "signals_total": 1401
+  "signals_total": 1402
  },
  "equity_history": [
   [
@@ -282,7 +282,7 @@
    0.095082
   ],
   [
-   1798475088,
+   1798475825,
    0.013177
   ]
  ],
@@ -294,7 +294,7 @@
    "size_sol": 0.0299,
    "pnl_pct": -55.1,
    "unrealized_sol": -0.13882,
-   "held_s": 1027453,
+   "held_s": 1028193,
    "peak_pct": null,
    "mcap_usd": 1640
   }
@@ -1572,6 +1572,17 @@
  ],
  "signals": [
   {
+   "time": "2026-12-28T17:33:27+01:00",
+   "symbol": "FOGE",
+   "mint": "7iVq3EeehqrcpctJVuLMfADHhCWBJPyEh8Lnwqzzpump",
+   "mcap_usd": 3274,
+   "buyers_30s": 22,
+   "buyers_2m": 24,
+   "action": "BLOCKED",
+   "result": "skipped",
+   "blocked": "KILL file present"
+  },
+  {
    "time": "2026-12-28T16:05:22+01:00",
    "symbol": "Man",
    "mint": "GBztY9DMTRNg2tcSLYz5Pg59NB4mtfAzkRj7ZrCQpump",
@@ -1666,17 +1677,6 @@
    "mcap_usd": 3126,
    "buyers_30s": 40,
    "buyers_2m": 40,
-   "action": "BLOCKED",
-   "result": "skipped",
-   "blocked": "KILL file present"
-  },
-  {
-   "time": "2026-12-27T12:50:15+01:00",
-   "symbol": "LEANT",
-   "mint": "36nUe3FjeFtTmUGYEaSHVA4mfBHZc6mianYt3xaipump",
-   "mcap_usd": 4444,
-   "buyers_30s": 16,
-   "buyers_2m": 29,
    "action": "BLOCKED",
    "result": "skipped",
    "blocked": "KILL file present"
